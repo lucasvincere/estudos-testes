@@ -11,12 +11,12 @@ fn main() {
     thread::sleep(Duration::from_secs(2));
     let mut enigo = Enigo::new(&Settings::default()).unwrap();
 
-    // write text
+    // escreve texto
     enigo
         .text("Hello World! here is a lot of text  ❤️")
         .unwrap();
 
-    // select all
+    // seleciona tudo
     enigo.key(Key::Control, Press).unwrap();
     enigo.key(Key::Unicode('a'), Click).unwrap();
     enigo.key(Key::Control, Release).unwrap();
