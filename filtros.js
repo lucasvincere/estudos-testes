@@ -9,9 +9,9 @@ const data = [
   { contato: "jane@example.com", name: "Jane 2" },
 ];
 
-process.stdin.on('keypress', (ch, key) => {
-  console.log('got "keypress"', ch, key);
-  if (key && key.ctrl && key.name == 'c') {
-    process.stdin.pause();
-  }
-});
+
+const uniqueContatos = Array.from(
+  new Map(data.map(item => [item.contato, item])).values()
+)
+
+console.log(uniqueContatos)

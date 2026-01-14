@@ -2,6 +2,7 @@ use enigo::{
     Direction::{Click, Press, Release},
     Enigo, Key, Keyboard, Settings,
 };
+
 use std::thread;
 use std::time::Duration;
 
